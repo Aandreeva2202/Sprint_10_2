@@ -1,0 +1,4 @@
+allure-pytest==2.16.2
+pytest==9.0.3
+requests==2.34.2
+requests-toolbelt==1.0.0
