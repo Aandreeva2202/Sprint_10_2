@@ -1,0 +1,1 @@
+{"uuid": "15a7421a-9af3-4a35-a723-474c1c1af930", "children": ["7f57ea96-0a66-463f-a680-9861d61120de"], "befores": [{"name": "user_data", "status": "passed", "steps": [{"name": "Генерация данных пользователя", "status": "passed", "start": 1796729478766, "stop": 1796729478766}], "start": 1796729478766, "stop": 1796729478767}], "start": 1796729478766, "stop": 1796729479271}
